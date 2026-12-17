@@ -1,4 +1,5 @@
 # Code Challenge 2
+amount = 5000
 
 money = eval(input(amount))
 dot = 0
