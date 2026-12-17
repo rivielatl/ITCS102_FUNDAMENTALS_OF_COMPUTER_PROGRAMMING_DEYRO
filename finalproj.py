@@ -1,11 +1,13 @@
 import os
 
 # START-UP
+print("This is the final project in ITCS102, I am your assistant RIVIEL for this system. \n")
+name = input("What is your name for formalization? --> ")
+print("_______________________________________________________")
+
 while True:
     os.system("cls")
-    print("This is the final project in ITCS102, I am your assistant RIVIEL for this system.")
-    print("_______________________________________________________")
-    foption = input("SELECT WHICH ONE DO YOU WANT TO GO OPEN: \n[1] ACTIVITIES \n[2] LESSONS \n[3] CODE CHALLENGES \n[0] EXIT \n_______________________________________________________ \n--> ")
+    foption = input(f"Welcome {name}! This is the FINAL PROJECT of Dan Gabriel D. Deyro from Section 1B \n_______________________________________________________\nSELECT WHICH ONE DO YOU WANT TO GO OPEN: \n[1] ACTIVITIES \n[2] LESSONS \n[3] CODE CHALLENGES \n[0] EXIT \n_______________________________________________________ \n--> ")
     if foption == "1":
         os.system("cls")
 
