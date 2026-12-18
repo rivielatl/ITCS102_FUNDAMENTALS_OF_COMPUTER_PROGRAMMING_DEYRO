@@ -1264,4 +1264,6 @@ while True:
     elif foption == "0":
         break
     else:
-        pass
+        os.system("cls")
+        slow_print("Error: Invalid Input, Please Try Again.")
+        time.sleep(1)
