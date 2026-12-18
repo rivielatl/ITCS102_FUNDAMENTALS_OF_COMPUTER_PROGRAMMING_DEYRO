@@ -1,6 +1,12 @@
 import os, time
 
-# START-UP
+# FUNCTION SLOW PRINT & START-UP
+def slow_print(text, delay=0.05):
+    for char in text:
+        print(char, end="", flush=True)
+        time.sleep(delay)
+    print()
+    
 print("This is the final project in ITCS102, I am your assistant RIVIEL for this system. \n")
 name = input("What is your name for formalization? --> ")
 print("_______________________________________________________")
