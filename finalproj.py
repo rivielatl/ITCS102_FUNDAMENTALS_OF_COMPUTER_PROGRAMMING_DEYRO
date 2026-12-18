@@ -1255,7 +1255,7 @@ while True:
         print("___________________________________________________")
         slow_print("|            SELECT A CODE CHALLENGE:             |")
         print("___________________________________________________")
-        slow_print("     > [1] CODE CHALLENGE #1 \n     > [2] CODE CHALLENGE #2 \n     > [3] CODE CHALLENGE #3 \n     > [4] CODE CHALLENGE #4\n     > [5] CODE CHALLENGE #5\n     > [6] CODE CHALLENGE #6\n     > [7] CODE CHALLENGE #7\n     > [8] CODE CHALLENGE #8\n     > [8] CODE CHALLENGE #9")
+        slow_print("     > [1] CODE CHALLENGE #1 \n     > [2] CODE CHALLENGE #2 \n     > [3] CODE CHALLENGE #3 \n     > [4] CODE CHALLENGE #4\n     > [5] CODE CHALLENGE #5\n     > [6] CODE CHALLENGE #6\n     > [7] CODE CHALLENGE #7\n     > [8] CODE CHALLENGE #8\n     > [9] CODE CHALLENGE #9")
         print("___________________________________________________")
         slow_print("     > [0] BACK")
         print("___________________________________________________")
