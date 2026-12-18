@@ -897,7 +897,7 @@ while True:
     elif foption == "2":
         os.system("cls")
 
-        def print():
+        def printz():
             print("The print() function in Python is used to display information on the screen. It allows programmers to show words, numbers, calculations, and other types of data. It is one of the most commonly used functions in Python because it helps users see the output of their programs. To use it, write print() and place the information you want to display inside the parentheses. If you want to display text, you must put quotation marks around it.")
             print("\nExample: \nprint(\"Hello, World!\") \nprint(\"Welcome to Python!\") \nprint(10 + 5)")
             print("\nOutput: \nHello, World! \nWelcome to Python! \n15")
@@ -939,8 +939,15 @@ while True:
             print("\nExample: \ndef greet(name): \n\tprint(\"Hello, \" + name + \"!\") \n\ngreet(\"John\") \ngreet(\"Maria\")")
             print("\nOutput: \nHello, John! \nHello, Maria!")
 
-        toption = input("SELECT A LESSONS: \n[1] PRINT \n[2] ESCAPE SEQUENCE \n[3] OPERATORS \n[4] IFs STATEMENT \n[5] LOOPS \n[6] LISTS \n[7] DICTIONARY \n[8] FUNCTIONS \n[0] BACK \n_______________________________________________________ \n--> ")
-
+        print("___________________________________________________")
+        slow_print("|                 SELECT A LESSON:                |")
+        print("___________________________________________________")
+        slow_print("     > [1] PRINT \n     > [2] ESCAPE SEQUENCE \n     > [3] OPERATORS \n     > [4] IFs STATEMENT\n     > [5] LOOPS\n     > [6] LISTS\n     > [7] DICTIONARY\n     > [8] FUNCTIONS")
+        print("___________________________________________________")
+        slow_print("     > [0] BACK")
+        print("___________________________________________________")
+        toption = input("--> ")
+       
     elif foption == "3":
         os.system("cls")
 
@@ -1245,8 +1252,15 @@ while True:
                         print(" ", end="")
                 print()
 
-
-        thoption = input("SELECT A LESSONS: \n[1] CODE CHALLENGE #1 \n[2] CODE CHALLENGE #2 \n[3] CODE CHALLENGE #3 \n[4] CODE CHALLENGE #4 \n[5] CODE CHALLENGE #5 \n[6] CODE CHALLENGE #6 \n[7] CODE CHALLENGE #7 \n[8] CODE CHALLENGE #8 \n[9] CODE CHALLENGE #9 \n[0] BACK \n_______________________________________________________ \n--> ")
+        print("___________________________________________________")
+        slow_print("|            SELECT A CODE CHALLENGE:             |")
+        print("___________________________________________________")
+        slow_print("     > [1] CODE CHALLENGE #1 \n     > [2] CODE CHALLENGE #2 \n     > [3] CODE CHALLENGE #3 \n     > [4] CODE CHALLENGE #4\n     > [5] CODE CHALLENGE #5\n     > [6] CODE CHALLENGE #6\n     > [7] CODE CHALLENGE #7\n     > [8] CODE CHALLENGE #8\n     > [8] CODE CHALLENGE #9")
+        print("___________________________________________________")
+        slow_print("     > [0] BACK")
+        print("___________________________________________________")
+        thoption = input("--> ")
+    
     elif foption == "0":
         break
     else:
