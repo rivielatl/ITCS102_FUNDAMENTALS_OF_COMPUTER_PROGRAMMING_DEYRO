@@ -6,14 +6,28 @@ def slow_print(text, delay=0.05):
         print(char, end="", flush=True)
         time.sleep(delay)
     print()
-    
-print("This is the final project in ITCS102, I am your assistant RIVIEL for this system. \n")
-name = input("What is your name for formalization? --> ")
-print("_______________________________________________________")
+
+os.system("color 04")
+os.system("cls")
+slow_print("Hi user, welcome to the project!")
+time.sleep(1)
+slow_print("I am your asssistant RIVIEL for this system.")
+time.sleep(1)
+slow_print("This is the final project in ITCS102 made by Dan Gabriel D. Deyro from Section 1B.\n")
+time.sleep(1)
+slow_print("What is your name for formalization?")
+name = input("--> ")
 
 while True:
     os.system("cls")
-    foption = input(f"Welcome {name}! This is the FINAL PROJECT of Dan Gabriel D. Deyro from Section 1B \n_______________________________________________________\nSELECT WHICH ONE DO YOU WANT TO GO OPEN: \n[1] ACTIVITIES \n[2] LESSONS \n[3] CODE CHALLENGES \n[0] EXIT \n_______________________________________________________ \n--> ")
+    slow_print(f"Welcome again, {name}! This is the SYSTEM PORTFOLIO made by Deyro.")
+    time.sleep(1)
+    print("___________________________________________________")
+    slow_print("|      SELECT WHICH ONE DO YOU WANT TO OPEN:      |")
+    print("___________________________________________________")
+    slow_print("     > [1] ACTIVITIES \n     > [2] LESSONS \n     > [3] CODE CHALLENGES \n     > [0] EXIT")
+    print("___________________________________________________")
+    foption = input("--> ")
     if foption == "1":
         os.system("cls")
 
@@ -871,9 +885,14 @@ while True:
                 else:
                     print("Invalid choice. Enter 1 to 6.")
 
-
-        print("_______________________________________________________")
-        ooption = input("SELECT AN ACTIVITY: \n[1] ACTIVITY 1 \n[2] ACTIVITY 2 \n[3] ACTIVITY 3 \n[4] ACTIVITY 4 \n[5] ACTIVITY 5\n[6] ACTIVITY 6 \n[7] ACTIVITY 7 \n[8] ACTIVITY 8 \n[9] ACTIVITY 9 \n[0] BACK \n[>] NEXT \n_______________________________________________________ \n--> ")
+        print("___________________________________________________")
+        slow_print("|                SELECT AN ACTIVITY:               |")
+        print("___________________________________________________")
+        slow_print("     > [1] ACTIVITY 1 \n     > [2] ACTIVITY 2 \n     > [3] ACTIVITY 3 \n     > [4] ACTIVITY 4\n     > [5] ACTIVITY 5\n     > [6] ACTIVITY 6\n     > [7] ACTIVITY 7\n     > [8] ACTIVITY 8\n     > [9] ACTIVITY 9\n     > [+] NEXT")
+        print("___________________________________________________")
+        slow_print("     > [0] BACK")
+        print("___________________________________________________")
+        ooption = input("--> ")
 
     elif foption == "2":
         os.system("cls")
