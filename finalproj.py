@@ -1,4 +1,4 @@
-import os
+import os, time
 
 # START-UP
 print("This is the final project in ITCS102, I am your assistant RIVIEL for this system. \n")
@@ -873,28 +873,46 @@ while True:
         os.system("cls")
 
         def print():
-            pass
-
+            print("The print() function in Python is used to display information on the screen. It allows programmers to show words, numbers, calculations, and other types of data. It is one of the most commonly used functions in Python because it helps users see the output of their programs. To use it, write print() and place the information you want to display inside the parentheses. If you want to display text, you must put quotation marks around it.")
+            print("\nExample: \nprint(\"Hello, World!\") \nprint(\"Welcome to Python!\") \nprint(10 + 5)")
+            print("\nOutput: \nHello, World! \nWelcome to Python! \n15")
+        
         def escsequence():
-            pass
+            print("Escape sequences are special characters in Python that begin with a backslash (\\). They are used to control how text appears when displayed using the print() function. For example, \\n creates a new line, which allows text to move to the next line. Meanwhile, \\t adds a tab or extra space between words, and \\\\ displays an actual backslash. Escape sequences are useful when organizing text and making program outputs cleaner and easier to read.")
+            print("\nExample: \nprint(\"Hello\\nWorld\") \nprint(\"Name:\\tJohn\") \nprint(\"This is a backslash: \\\\\")")
+            print("\nOutput: \nHello \nWorld \nName:   John \nThis is a backslash: \\")
 
         def operators():
-            pass
+            print("Operators are symbols used in Python to perform different operations on values and variables. They allow programmers to perform mathematical calculations, compare values, and combine conditions. Arithmetic operators include + for addition, - for subtraction, * for multiplication, / for division, and % for getting the remainder. Comparison operators, such as ==, !=, >, and <, are used to compare two values. Logical operators, such as and, or, and not, are used to combine or reverse conditions. Operators are important because they help programs calculate information and make decisions.")
+            print("\nExample: \na = 10 \nb = 5 \nprint(a + b) \nprint(a - b) \nprint(a * b) \nprint(a / b) \nprint(a > b) \nprint(a == b)")
+            print("\nOutput: \n15 \n5 \n50 \n2.0 \nTrue \nFalse")
 
         def ifs():
-            pass
+            print("If statements are used in Python to make decisions based on certain conditions. They allow a program to perform different actions depending on whether a condition is true or false. The if statement checks the first condition, while elif means \"else if\" and checks another condition if the previous one is false. The else statement runs when none of the previous conditions are true. If statements are useful when creating programs that need to make choices, such as checking grades, determining age requirements, or identifying whether a number is positive or negative.")
+            print("\nExample: \ngrade = 90 \n\nif grade >= 90: \n\tprint(\"Excellent!\") \nelif grade >= 75: \n\tprint(\"Passed!\") \nelse: \n\tprint(\"Failed!\")")
+            print("\nOutput: \nExcellent!")
 
         def loops():
-            pass
+            print("Loops are used in Python to repeat a block of code multiple times without writing the same instructions repeatedly. There are two common types of loops: for loops and while loops. A for loop is used when you want to repeat an action for each item in a sequence or for a specific number of times. On the other hand, a while loop continues repeating as long as its condition remains true. Loops are useful for tasks such as counting numbers, displaying multiple messages, and processing several pieces of information.")
+            print("\nExample (using a for loop): \nfor number in range(1, 6): \n\tprint(number)")
+            print("\nOutput: \n1\n2\n3\n4\n5")
+            print("\nExample (using a while loop): \ncount = 1 \n\nwhile count <= 5: \n\tprint(count) \n\tcount += 1")
+            print("\nOutput: \n1\n2\n3\n4\n5")
 
         def lists():
-            pass
+            print("Lists are used in Python to store multiple values in a single variable. They are created using square brackets [], with each item separated by a comma. A list can contain different types of data, such as strings, integers, and even other lists. One important feature of lists is that they are changeable, meaning you can add, remove, or modify their elements. Each item in a list has an index, starting from 0, which allows programmers to access specific elements. Lists are useful when storing collections of information, such as student names, grades, or favorite foods.")
+            print("\nExample: \nfruits = [\"Apple\", \"Banana\", \"Orange\"] \n\nprint(fruits) \nprint(fruits[0]) \n\nfruits.append(\"Mango\") \nprint(fruits) \n\nfruits.remove(\"Banana\") \nprint(fruits)")
+            print("\nOutput: \n['Apple', 'Banana', 'Orange'] \nApple \n['Apple', 'Banana', 'Orange', 'Mango'] \n['Apple', 'Orange', 'Mango']")
 
         def dictionary():
-            pass
-
+            print("Dictionaries are used in Python to store information in pairs of keys and values. They are created using curly brackets {}, where each item has a key followed by a colon and its corresponding value. Unlike lists, which use numbered indexes, dictionaries use keys to access specific information. For example, a student dictionary can contain keys such as \"name\", \"age\", and \"grade\", with their corresponding values. Dictionaries are changeable, allowing programmers to add, update, or remove information. They are useful when organizing related data that has specific labels.")
+            print("\nExample: \nstudent = { \n\t\"name\": \"John\", \n\t\"age\": 18, \n\t\"grade\": 95 \n} \n\nprint(student[\"name\"]) \nprint(student[\"age\"]) \n\nstudent[\"grade\"] = 98 \nstudent[\"course\"] = \"IT\" \n\nprint(student)")
+            print("\nOutput: \nJohn \n18 \n{'name': 'John', 'age': 18, 'grade': 98, 'course': 'IT'}")
+        
         def function():
-            pass
+            print("Functions are reusable blocks of code that perform a specific task. In Python, functions are created using the def keyword, followed by the function name and parentheses. The code inside the function must be indented. A function does not run automatically when it is created; it must be called by writing its name followed by parentheses. Functions can also accept parameters, which allow users to provide information, and they can return values using the return statement. Functions are important because they help organize code, avoid repetition, and make programs easier to understand and maintain.")
+            print("\nExample: \ndef greet(name): \n\tprint(\"Hello, \" + name + \"!\") \n\ngreet(\"John\") \ngreet(\"Maria\")")
+            print("\nOutput: \nHello, John! \nHello, Maria!")
 
         toption = input("SELECT A LESSONS: \n[1] PRINT \n[2] ESCAPE SEQUENCE \n[3] OPERATORS \n[4] IFs STATEMENT \n[5] LOOPS \n[6] LISTS \n[7] DICTIONARY \n[8] FUNCTIONS \n[0] BACK \n_______________________________________________________ \n--> ")
 
