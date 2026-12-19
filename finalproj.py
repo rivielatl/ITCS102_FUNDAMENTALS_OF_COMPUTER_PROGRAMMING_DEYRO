@@ -22,6 +22,7 @@ while True:
     os.system("cls")
     slow_print(f"Welcome again, {name}! This is the SYSTEM PORTFOLIO made by Deyro.")
     time.sleep(1)
+    mainoption = False
     print("___________________________________________________")
     slow_print("|      SELECT WHICH ONE DO YOU WANT TO OPEN:      |")
     print("___________________________________________________")
@@ -29,8 +30,6 @@ while True:
     print("___________________________________________________")
     foption = input("--> ")
     if foption == "1":
-        os.system("cls")
-
         def act1():
             print("Dan Gabriel D. Deyro \nDan Gabriel D. Deyro \nDan Gabriel D. Deyro \nDan Gabriel D. Deyro \nDan Gabriel D. Deyro \nDan Gabriel D. Deyro \nDan Gabriel D. Deyro \nDan Gabriel D. Deyro \nDan Gabriel D. Deyro \nDan Gabriel D. Deyro \n\nBachelor of Science in Information Technology \nBachelor of Science in Information Technology \nBachelor of Science in Information Technology \nBachelor of Science in Information Technology \nBachelor of Science in Information Technology \nBachelor of Science in Information Technology \nBachelor of Science in Information Technology \nBachelor of Science in Information Technology \nBachelor of Science in Information Technology \nBachelor of Science in Information Technology")
 
@@ -885,18 +884,121 @@ while True:
                 else:
                     print("Invalid choice. Enter 1 to 6.")
 
-        print("___________________________________________________")
-        slow_print("|                SELECT AN ACTIVITY:               |")
-        print("___________________________________________________")
-        slow_print("     > [1] ACTIVITY 1 \n     > [2] ACTIVITY 2 \n     > [3] ACTIVITY 3 \n     > [4] ACTIVITY 4\n     > [5] ACTIVITY 5\n     > [6] ACTIVITY 6\n     > [7] ACTIVITY 7\n     > [8] ACTIVITY 8\n     > [9] ACTIVITY 9\n     > [+] NEXT")
-        print("___________________________________________________")
-        slow_print("     > [0] BACK")
-        print("___________________________________________________")
-        ooption = input("--> ")
+        while True:
+            if mainoption == True:
+                break
+
+            os.system("cls")
+            print("___________________________________________________")
+            slow_print("|                SELECT AN ACTIVITY:               |")
+            print("___________________________________________________")
+            slow_print("     > [1] ACTIVITY 1 \n     > [2] ACTIVITY 2 \n     > [3] ACTIVITY 3 \n     > [4] ACTIVITY 4\n     > [5] ACTIVITY 5\n     > [6] ACTIVITY 6\n     > [7] ACTIVITY 7\n     > [8] ACTIVITY 8\n     > [9] ACTIVITY 9\n     > [+] NEXT")
+            print("___________________________________________________")
+            slow_print("     > [0] BACK")
+            print("___________________________________________________")
+            ooption = input("--> ")
+
+            if ooption == "1":
+                pass
+            elif ooption == "2":
+                pass
+            elif ooption == "3":
+                pass
+            elif ooption == "4":
+                pass
+            elif ooption == "5":
+                pass
+            elif ooption == "6":
+                pass
+            elif ooption == "7":
+                pass
+            elif ooption == "8":
+                pass
+            elif ooption == "9":
+                pass
+            elif ooption == "0":
+                break
+            elif ooption == "+":
+                while True:
+                    if mainoption == True:
+                        break
+
+                    os.system("cls")
+                    print("___________________________________________________")
+                    print("|                SELECT AN ACTIVITY:               |")
+                    print("___________________________________________________")
+                    slow_print("     > [1] ACTIVITY 10 \n     > [2] ACTIVITY 11 \n     > [3] ACTIVITY 12 \n     > [4] ACTIVITY 13\n     > [5] ACTIVITY 14\n     > [6] ACTIVITY 15\n     > [7] ACTIVITY 16\n     > [8] ACTIVITY 17\n     > [9] ACTIVITY 18\n     > [-] PREVIOUS\n     > [+] NEXT")
+                    print("___________________________________________________")
+                    slow_print("     > [0] BACK")
+                    print("___________________________________________________")
+                    osoption = input("--> ")
+
+                    if osoption == "1":
+                        pass
+                    elif osoption == "2":
+                        pass
+                    elif osoption == "3":
+                        pass
+                    elif osoption == "4":
+                        pass
+                    elif osoption == "5":
+                        pass
+                    elif osoption == "6":
+                        pass
+                    elif osoption == "7":
+                        pass
+                    elif osoption == "8":
+                        pass
+                    elif osoption == "9":
+                        pass
+                    elif osoption == "0":
+                        mainoption = True
+                        break
+                    elif osoption == "-":
+                        break
+                    elif osoption == "+":
+                        while True:
+                            os.system("cls")
+                            print("___________________________________________________")
+                            print("|                SELECT AN ACTIVITY:               |")
+                            print("___________________________________________________")
+                            slow_print("     > [1] ACTIVITY 19 \n     > [2] ACTIVITY 20 \n     > [3] ACTIVITY 21 \n     > [4] ACTIVITY 22\n     > [5] ACTIVITY 23\n     > [6] ACTIVITY 24\n     > [7] ACTIVITY 25\n     > [-] PREVIOUS")
+                            print("___________________________________________________")
+                            slow_print("     > [0] BACK")
+                            print("___________________________________________________")
+                            otoption = input("--> ")
+                            
+                            if otoption == "1":
+                                pass
+                            elif otoption == "2":
+                                pass
+                            elif otoption == "3":
+                                pass
+                            elif otoption == "4":
+                                pass
+                            elif otoption == "5":
+                                pass
+                            elif otoption == "6":
+                                pass
+                            elif otoption == "7":
+                                pass
+                            elif otoption == "8":
+                                pass
+                            elif otoption == "9":
+                                pass
+                            elif otoption == "0":
+                                mainoption = True
+                                break
+                            elif otoption == "-":
+                                break
+                            else:
+                                pass
+                    else:
+                        pass
+            else:
+                pass
 
     elif foption == "2":
-        os.system("cls")
-
         def printz():
             print("The print() function in Python is used to display information on the screen. It allows programmers to show words, numbers, calculations, and other types of data. It is one of the most commonly used functions in Python because it helps users see the output of their programs. To use it, write print() and place the information you want to display inside the parentheses. If you want to display text, you must put quotation marks around it.")
             print("\nExample: \nprint(\"Hello, World!\") \nprint(\"Welcome to Python!\") \nprint(10 + 5)")
@@ -939,6 +1041,7 @@ while True:
             print("\nExample: \ndef greet(name): \n\tprint(\"Hello, \" + name + \"!\") \n\ngreet(\"John\") \ngreet(\"Maria\")")
             print("\nOutput: \nHello, John! \nHello, Maria!")
 
+        os.system("cls")
         print("___________________________________________________")
         slow_print("|                 SELECT A LESSON:                |")
         print("___________________________________________________")
@@ -947,10 +1050,29 @@ while True:
         slow_print("     > [0] BACK")
         print("___________________________________________________")
         toption = input("--> ")
-       
-    elif foption == "3":
-        os.system("cls")
 
+        if toption == "1":
+            pass
+        elif toption == "2":
+            pass
+        elif toption == "3":
+            pass
+        elif toption == "4":
+            pass
+        elif toption == "5":
+            pass
+        elif toption == "6":
+            pass
+        elif toption == "7":
+            pass
+        elif toption == "8":
+            pass
+        elif toption == "0":
+            continue
+        else:
+            pass
+
+    elif foption == "3":
         def cc1():
             # Code Challenge 1 (Pyramid Asterisk)
 
@@ -1252,6 +1374,7 @@ while True:
                         print(" ", end="")
                 print()
 
+        os.system("cls")
         print("___________________________________________________")
         slow_print("|            SELECT A CODE CHALLENGE:             |")
         print("___________________________________________________")
@@ -1260,7 +1383,28 @@ while True:
         slow_print("     > [0] BACK")
         print("___________________________________________________")
         thoption = input("--> ")
-    
+
+        if thoption == "1":
+            pass
+        elif thoption == "2":
+            pass
+        elif thoption == "3":
+            pass
+        elif thoption == "4":
+            pass
+        elif thoption == "5":
+            pass
+        elif thoption == "6":
+            pass
+        elif thoption == "7":
+            pass
+        elif thoption == "8":
+            pass
+        elif thoption == "0":
+            continue
+        else:
+            pass
+            
     elif foption == "0":
         break
     else:
