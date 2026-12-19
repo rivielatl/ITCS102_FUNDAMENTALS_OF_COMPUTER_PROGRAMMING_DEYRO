@@ -911,7 +911,9 @@ while True:
                     print("___________________________________________________")
                     print("|                   ACTIVITY #1:                  |")
                     print("___________________________________________________")
-
+                    print("Source Code: \n")
+                    print(inspect.getsource(act1))
+                    print("\nOutput: \n")
                     print("___________________________________________________")
                     print("     > [+] NEXT\n     > [9] BACK\n     > [0] MAIN MENU")
                     print("___________________________________________________")
@@ -938,7 +940,9 @@ while True:
                     print("___________________________________________________")
                     print("|                   ACTIVITY #2:                  |")
                     print("___________________________________________________")
-
+                    print("Source Code: \n")
+                    print(inspect.getsource(act2))
+                    print("\nOutput: \n")
                     print("___________________________________________________")
                     print("     > [-] PREVIOUS\n     > [+] NEXT\n     > [9] BACK\n     > [0] MAIN MENU")
                     print("___________________________________________________")
@@ -968,7 +972,9 @@ while True:
                     print("___________________________________________________")
                     print("|                   ACTIVITY #3:                  |")
                     print("___________________________________________________")
-
+                    print("Source Code: \n")
+                    print(inspect.getsource(act3))
+                    print("\nOutput: \n")
                     print("___________________________________________________")
                     print("     > [-] PREVIOUS\n     > [+] NEXT\n     > [9] BACK\n     > [0] MAIN MENU")
                     print("___________________________________________________")
@@ -998,7 +1004,9 @@ while True:
                     print("___________________________________________________")
                     print("|                   ACTIVITY #4:                  |")
                     print("___________________________________________________")
-
+                    print("Source Code: \n")
+                    print(inspect.getsource(act4))
+                    print("\nOutput: \n")
                     print("___________________________________________________")
                     print("     > [-] PREVIOUS\n     > [+] NEXT\n     > [9] BACK\n     > [0] MAIN MENU")
                     print("___________________________________________________")
@@ -1028,7 +1036,9 @@ while True:
                     print("___________________________________________________")
                     print("|                   ACTIVITY #5:                  |")
                     print("___________________________________________________")
-
+                    print("Source Code: \n")
+                    print(inspect.getsource(act5))
+                    print("\nOutput: \n")
                     print("___________________________________________________")
                     print("     > [-] PREVIOUS\n     > [+] NEXT\n     > [9] BACK\n     > [0] MAIN MENU")
                     print("___________________________________________________")
@@ -1058,7 +1068,9 @@ while True:
                     print("___________________________________________________")
                     print("|                   ACTIVITY #6:                  |")
                     print("___________________________________________________")
-
+                    print("Source Code: \n")
+                    print(inspect.getsource(act6))
+                    print("\nOutput: \n")
                     print("___________________________________________________")
                     print("     > [-] PREVIOUS\n     > [+] NEXT\n     > [9] BACK\n     > [0] MAIN MENU")
                     print("___________________________________________________")
@@ -1088,7 +1100,9 @@ while True:
                     print("___________________________________________________")
                     print("|                   ACTIVITY #7:                  |")
                     print("___________________________________________________")
-
+                    print("Source Code: \n")
+                    print(inspect.getsource(act7))
+                    print("\nOutput: \n")
                     print("___________________________________________________")
                     print("     > [-] PREVIOUS\n     > [+] NEXT\n     > [9] BACK\n     > [0] MAIN MENU")
                     print("___________________________________________________")
@@ -1118,7 +1132,9 @@ while True:
                     print("___________________________________________________")
                     print("|                   ACTIVITY #8:                  |")
                     print("___________________________________________________")
-
+                    print("Source Code: \n")
+                    print(inspect.getsource(act8))
+                    print("\nOutput: \n")
                     print("___________________________________________________")
                     print("     > [-] PREVIOUS\n     > [+] NEXT\n     > [9] BACK\n     > [0] MAIN MENU")
                     print("___________________________________________________")
@@ -1148,7 +1164,9 @@ while True:
                         print("___________________________________________________")
                         print("|                   ACTIVITY #9:                  |")
                         print("___________________________________________________")
-
+                        print("Source Code: \n")
+                        print(inspect.getsource(act9))
+                        print("\nOutput: \n")
                         print("___________________________________________________")
                         print("     > [-] PREVIOUS\n     > [9] BACK\n     > [0] MAIN MENU")
                         print("___________________________________________________")
@@ -1194,7 +1212,9 @@ while True:
                             print("___________________________________________________")
                             print("|                  ACTIVITY #10:                  |")
                             print("___________________________________________________")
-        
+                            print("Source Code: \n")
+                            print(inspect.getsource(act10))
+                            print("\nOutput: \n")
                             print("___________________________________________________")
                             print("     > [+] NEXT\n     > [9] BACK\n     > [0] MAIN MENU")
                             print("___________________________________________________")
@@ -1221,7 +1241,9 @@ while True:
                             print("___________________________________________________")
                             print("|                  ACTIVITY #11:                  |")
                             print("___________________________________________________")
-        
+                            print("Source Code: \n")
+                            print(inspect.getsource(act11))
+                            print("\nOutput: \n")
                             print("___________________________________________________")
                             print("     > [-] PREVIOUS\n     > [+] NEXT\n     > [9] BACK\n     > [0] MAIN MENU")
                             print("___________________________________________________")
@@ -1251,7 +1273,9 @@ while True:
                             print("___________________________________________________")
                             print("|                   ACTIVITY #12:                  |")
                             print("___________________________________________________")
-        
+                            print("Source Code: \n")
+                            print(inspect.getsource(act12))
+                            print("\nOutput: \n")
                             print("___________________________________________________")
                             print("     > [-] PREVIOUS\n     > [+] NEXT\n     > [9] BACK\n     > [0] MAIN MENU")
                             print("___________________________________________________")
@@ -1281,7 +1305,9 @@ while True:
                             print("___________________________________________________")
                             print("|                   ACTIVITY #13:                  |")
                             print("___________________________________________________")
-        
+                            print("Source Code: \n")
+                            print(inspect.getsource(act13))
+                            print("\nOutput: \n")
                             print("___________________________________________________")
                             print("     > [-] PREVIOUS\n     > [+] NEXT\n     > [9] BACK\n     > [0] MAIN MENU")
                             print("___________________________________________________")
@@ -1311,7 +1337,9 @@ while True:
                             print("___________________________________________________")
                             print("|                  ACTIVITY #14:                  |")
                             print("___________________________________________________")
-        
+                            print("Source Code: \n")
+                            print(inspect.getsource(act14))
+                            print("\nOutput: \n")
                             print("___________________________________________________")
                             print("     > [-] PREVIOUS\n     > [+] NEXT\n     > [9] BACK\n     > [0] MAIN MENU")
                             print("___________________________________________________")
@@ -1341,7 +1369,9 @@ while True:
                             print("___________________________________________________")
                             print("|                  ACTIVITY #15:                  |")
                             print("___________________________________________________")
-        
+                            print("Source Code: \n")
+                            print(inspect.getsource(act15))
+                            print("\nOutput: \n")
                             print("___________________________________________________")
                             print("     > [-] PREVIOUS\n     > [+] NEXT\n     > [9] BACK\n     > [0] MAIN MENU")
                             print("___________________________________________________")
@@ -1371,7 +1401,9 @@ while True:
                             print("___________________________________________________")
                             print("|                   ACTIVITY #16:                  |")
                             print("___________________________________________________")
-        
+                            print("Source Code: \n")
+                            print(inspect.getsource(act16))
+                            print("\nOutput: \n")
                             print("___________________________________________________")
                             print("     > [-] PREVIOUS\n     > [+] NEXT\n     > [9] BACK\n     > [0] MAIN MENU")
                             print("___________________________________________________")
@@ -1401,7 +1433,9 @@ while True:
                             print("___________________________________________________")
                             print("|                  ACTIVITY #17:                  |")
                             print("___________________________________________________")
-        
+                            print("Source Code: \n")
+                            print(inspect.getsource(act17))
+                            print("\nOutput: \n")
                             print("___________________________________________________")
                             print("     > [-] PREVIOUS\n     > [+] NEXT\n     > [9] BACK\n     > [0] MAIN MENU")
                             print("___________________________________________________")
@@ -1431,7 +1465,9 @@ while True:
                                 print("___________________________________________________")
                                 print("|                  ACTIVITY #18:                  |")
                                 print("___________________________________________________")
-            
+                                print("Source Code: \n")
+                                print(inspect.getsource(act18))
+                                print("\nOutput: \n")
                                 print("___________________________________________________")
                                 print("     > [-] PREVIOUS\n     > [9] BACK\n     > [0] MAIN MENU")
                                 print("___________________________________________________")
@@ -1457,6 +1493,9 @@ while True:
                         break
                     elif osoption == "+":
                         while True:
+                            if mainoption == True:
+                                break
+
                             os.system("cls")
                             otvar = otoption
                             if otvar is None:
@@ -1475,7 +1514,9 @@ while True:
                                     print("___________________________________________________")
                                     print("|                  ACTIVITY #19:                  |")
                                     print("___________________________________________________")
-                
+                                    print("Source Code: \n")
+                                    print(inspect.getsource(act19))
+                                    print("\nOutput: \n")
                                     print("___________________________________________________")
                                     print("     > [+] NEXT\n     > [9] BACK\n     > [0] MAIN MENU")
                                     print("___________________________________________________")
@@ -1487,6 +1528,7 @@ while True:
                                         break
                                     elif selector == "0":
                                         otvar = None
+                                        otoption = None
                                         mainoption = True
                                         break
                                     elif selector == "+":
@@ -1502,7 +1544,9 @@ while True:
                                     print("___________________________________________________")
                                     print("|                  ACTIVITY #20:                  |")
                                     print("___________________________________________________")
-                
+                                    print("Source Code: \n")
+                                    print(inspect.getsource(act20))
+                                    print("\nOutput: \n")
                                     print("___________________________________________________")
                                     print("     > [-] PREVIOUS\n     > [+] NEXT\n     > [9] BACK\n     > [0] MAIN MENU")
                                     print("___________________________________________________")
@@ -1514,6 +1558,7 @@ while True:
                                         break
                                     elif selector == "0":
                                         otvar = None
+                                        otoption = None
                                         mainoption = True
                                         break
                                     elif selector == "+":
@@ -1532,7 +1577,9 @@ while True:
                                     print("___________________________________________________")
                                     print("|                  ACTIVITY #21:                  |")
                                     print("___________________________________________________")
-                
+                                    print("Source Code: \n")
+                                    print(inspect.getsource(act21))
+                                    print("\nOutput: \n")
                                     print("___________________________________________________")
                                     print("     > [-] PREVIOUS\n     > [+] NEXT\n     > [9] BACK\n     > [0] MAIN MENU")
                                     print("___________________________________________________")
@@ -1544,6 +1591,7 @@ while True:
                                         break
                                     elif selector == "0":
                                         otvar = None
+                                        otoption = None
                                         mainoption = True
                                         break
                                     elif selector == "+":
@@ -1562,7 +1610,9 @@ while True:
                                     print("___________________________________________________")
                                     print("|                  ACTIVITY #22:                  |")
                                     print("___________________________________________________")
-                
+                                    print("Source Code: \n")
+                                    print(inspect.getsource(act22))
+                                    print("\nOutput: \n")
                                     print("___________________________________________________")
                                     print("     > [-] PREVIOUS\n     > [+] NEXT\n     > [9] BACK\n     > [0] MAIN MENU")
                                     print("___________________________________________________")
@@ -1574,6 +1624,7 @@ while True:
                                         break
                                     elif selector == "0":
                                         otvar = None
+                                        otoption = None
                                         mainoption = True
                                         break
                                     elif selector == "+":
@@ -1592,7 +1643,9 @@ while True:
                                     print("___________________________________________________")
                                     print("|                  ACTIVITY #23:                  |")
                                     print("___________________________________________________")
-                
+                                    print("Source Code: \n")
+                                    print(inspect.getsource(act23))
+                                    print("\nOutput: \n")
                                     print("___________________________________________________")
                                     print("     > [-] PREVIOUS\n     > [+] NEXT\n     > [9] BACK\n     > [0] MAIN MENU")
                                     print("___________________________________________________")
@@ -1604,6 +1657,7 @@ while True:
                                         break
                                     elif selector == "0":
                                         otvar = None
+                                        otoption = None
                                         mainoption = True
                                         break
                                     elif selector == "+":
@@ -1622,7 +1676,9 @@ while True:
                                     print("___________________________________________________")
                                     print("|                  ACTIVITY #24:                  |")
                                     print("___________________________________________________")
-                
+                                    print("Source Code: \n")
+                                    print(inspect.getsource(act24))
+                                    print("\nOutput: \n")
                                     print("___________________________________________________")
                                     print("     > [-] PREVIOUS\n     > [+] NEXT\n     > [9] BACK\n     > [0] MAIN MENU")
                                     print("___________________________________________________")
@@ -1634,6 +1690,7 @@ while True:
                                         break
                                     elif selector == "0":
                                         otvar = None
+                                        otoption = None
                                         mainoption = True
                                         break
                                     elif selector == "+":
@@ -1652,9 +1709,11 @@ while True:
                                     print("___________________________________________________")
                                     print("|                  ACTIVITY #25:                  |")
                                     print("___________________________________________________")
-                
+                                    print("Source Code: \n")
+                                    print(inspect.getsource(act25))
+                                    print("\nOutput: \n")
                                     print("___________________________________________________")
-                                    print("     > [-] PREVIOUS\n     > [+] NEXT\n     > [9] BACK\n     > [0] MAIN MENU")
+                                    print("     > [-] PREVIOUS\n     > [9] BACK\n     > [0] MAIN MENU")
                                     print("___________________________________________________")
                                     selector = input("--> ")
                 
@@ -1664,10 +1723,8 @@ while True:
                                         break
                                     elif selector == "0":
                                         otvar = None
+                                        otoption = None
                                         mainoption = True
-                                        break
-                                    elif selector == "+":
-                                        otoption = "8"
                                         break
                                     elif selector == "-":
                                         otoption = "6"
@@ -2334,6 +2391,7 @@ while True:
                     print("___________________________________________________")
                     print("Source Code: \n")
                     print(inspect.getsource(cc1))
+                    print("\nOutput: \n")
                     print("___________________________________________________")
                     print("     > [+] NEXT\n     > [9] BACK\n     > [0] MAIN MENU")
                     print("___________________________________________________")
@@ -2362,6 +2420,7 @@ while True:
                     print("___________________________________________________")
                     print("Source Code: \n")
                     print(inspect.getsource(cc2))
+                    print("\nOutput: \n")
                     print("___________________________________________________")
                     print("     > [-] PREVIOUS\n     > [+] NEXT\n     > [9] BACK\n     > [0] MAIN MENU")
                     print("___________________________________________________")
@@ -2393,6 +2452,7 @@ while True:
                     print("___________________________________________________")
                     print("Source Code: \n")
                     print(inspect.getsource(cc3))
+                    print("\nOutput: \n")
                     print("___________________________________________________")
                     print("     > [-] PREVIOUS\n     > [+] NEXT\n     > [9] BACK\n     > [0] MAIN MENU")
                     print("___________________________________________________")
@@ -2424,6 +2484,7 @@ while True:
                     print("___________________________________________________")
                     print("Source Code: \n")
                     print(inspect.getsource(cc4))
+                    print("\nOutput: \n")
                     print("___________________________________________________")
                     print("     > [-] PREVIOUS\n     > [+] NEXT\n     > [9] BACK\n     > [0] MAIN MENU")
                     print("___________________________________________________")
@@ -2455,6 +2516,7 @@ while True:
                     print("___________________________________________________")
                     print("Source Code: \n")
                     print(inspect.getsource(cc5))
+                    print("\nOutput: \n")
                     print("___________________________________________________")
                     print("     > [-] PREVIOUS\n     > [+] NEXT\n     > [9] BACK\n     > [0] MAIN MENU")
                     print("___________________________________________________")
@@ -2486,6 +2548,7 @@ while True:
                     print("___________________________________________________")
                     print("Source Code: \n")
                     print(inspect.getsource(cc6))
+                    print("\nOutput: \n")
                     print("___________________________________________________")
                     print("     > [-] PREVIOUS\n     > [+] NEXT\n     > [9] BACK\n     > [0] MAIN MENU")
                     print("___________________________________________________")
@@ -2517,6 +2580,7 @@ while True:
                     print("___________________________________________________")
                     print("Source Code: \n")
                     print(inspect.getsource(cc7))
+                    print("\nOutput: \n")
                     print("___________________________________________________")
                     print("     > [-] PREVIOUS\n     > [+] NEXT\n     > [9] BACK\n     > [0] MAIN MENU")
                     print("___________________________________________________")
@@ -2548,6 +2612,7 @@ while True:
                     print("___________________________________________________")
                     print("Source Code: \n")
                     print(inspect.getsource(cc8))
+                    print("\nOutput: \n")
                     print("___________________________________________________")
                     print("     > [-] PREVIOUS\n     > [+] NEXT\n     > [9] BACK\n     > [0] MAIN MENU")
                     print("___________________________________________________")
@@ -2579,6 +2644,7 @@ while True:
                         print("___________________________________________________")
                         print("Source Code: \n")
                         print(inspect.getsource(cc9))
+                        print("\nOutput: \n")
                         print("___________________________________________________")
                         print("     > [-] PREVIOUS\n     > [9] BACK\n     > [0] MAIN MENU")
                         print("___________________________________________________")
