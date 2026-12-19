@@ -20,6 +20,8 @@ name = input("--> ")
 
 while True:
     ooption = None
+    osoption = None
+    otoption = None
     toption = None
     thoption = None
     os.system("cls")
@@ -904,23 +906,269 @@ while True:
                 ooption = input("--> ")
 
             if ooption == "1":
-                pass
+                while True:
+                    os.system("cls")
+                    print("___________________________________________________")
+                    print("|                   ACTIVITY #1:                  |")
+                    print("___________________________________________________")
+
+                    print("___________________________________________________")
+                    print("     > [+] NEXT\n     > [9] BACK\n     > [0] MAIN MENU")
+                    print("___________________________________________________")
+                    selector = input("--> ")
+
+                    if selector == "9":
+                        ovar = None
+                        ooption = None
+                        break
+                    elif selector == "0":
+                        ovar = None
+                        mainoption = True
+                        break
+                    elif selector == "+":
+                        ooption = "2"
+                        break
+                    else:
+                        os.system("cls")
+                        slow_print("Error: Invalid Input, Please Try Again.")
+                        time.sleep(1)
             elif ooption == "2":
-                pass
+                while True:
+                    os.system("cls")
+                    print("___________________________________________________")
+                    print("|                   ACTIVITY #2:                  |")
+                    print("___________________________________________________")
+
+                    print("___________________________________________________")
+                    print("     > [-] PREVIOUS\n     > [+] NEXT\n     > [9] BACK\n     > [0] MAIN MENU")
+                    print("___________________________________________________")
+                    selector = input("--> ")
+
+                    if selector == "9":
+                        ovar = None
+                        ooption = None
+                        break
+                    elif selector == "0":
+                        ovar = None
+                        mainoption = True
+                        break
+                    elif selector == "+":
+                        ooption = "3"
+                        break
+                    elif selector == "-":
+                        ooption = "1"
+                        break
+                    else:
+                        os.system("cls")
+                        slow_print("Error: Invalid Input, Please Try Again.")
+                        time.sleep(1)
             elif ooption == "3":
-                pass
+                while True:
+                    os.system("cls")
+                    print("___________________________________________________")
+                    print("|                   ACTIVITY #3:                  |")
+                    print("___________________________________________________")
+
+                    print("___________________________________________________")
+                    print("     > [-] PREVIOUS\n     > [+] NEXT\n     > [9] BACK\n     > [0] MAIN MENU")
+                    print("___________________________________________________")
+                    selector = input("--> ")
+
+                    if selector == "9":
+                        ovar = None
+                        ooption = None
+                        break
+                    elif selector == "0":
+                        ovar = None
+                        mainoption = True
+                        break
+                    elif selector == "+":
+                        ooption = "4"
+                        break
+                    elif selector == "-":
+                        ooption = "2"
+                        break
+                    else:
+                        os.system("cls")
+                        slow_print("Error: Invalid Input, Please Try Again.")
+                        time.sleep(1)
             elif ooption == "4":
-                pass
+                while True:
+                    os.system("cls")
+                    print("___________________________________________________")
+                    print("|                   ACTIVITY #4:                  |")
+                    print("___________________________________________________")
+
+                    print("___________________________________________________")
+                    print("     > [-] PREVIOUS\n     > [+] NEXT\n     > [9] BACK\n     > [0] MAIN MENU")
+                    print("___________________________________________________")
+                    selector = input("--> ")
+
+                    if selector == "9":
+                        ovar = None
+                        ooption = None
+                        break
+                    elif selector == "0":
+                        ovar = None
+                        mainoption = True
+                        break
+                    elif selector == "+":
+                        ooption = "5"
+                        break
+                    elif selector == "-":
+                        ooption = "3"
+                        break
+                    else:
+                        os.system("cls")
+                        slow_print("Error: Invalid Input, Please Try Again.")
+                        time.sleep(1)
             elif ooption == "5":
-                pass
+                while True:
+                    os.system("cls")
+                    print("___________________________________________________")
+                    print("|                   ACTIVITY #5:                  |")
+                    print("___________________________________________________")
+
+                    print("___________________________________________________")
+                    print("     > [-] PREVIOUS\n     > [+] NEXT\n     > [9] BACK\n     > [0] MAIN MENU")
+                    print("___________________________________________________")
+                    selector = input("--> ")
+
+                    if selector == "9":
+                        ovar = None
+                        ooption = None
+                        break
+                    elif selector == "0":
+                        ovar = None
+                        mainoption = True
+                        break
+                    elif selector == "+":
+                        ooption = "6"
+                        break
+                    elif selector == "-":
+                        ooption = "4"
+                        break
+                    else:
+                        os.system("cls")
+                        slow_print("Error: Invalid Input, Please Try Again.")
+                        time.sleep(1)
             elif ooption == "6":
-                pass
+                while True:
+                    os.system("cls")
+                    print("___________________________________________________")
+                    print("|                   ACTIVITY #6:                  |")
+                    print("___________________________________________________")
+
+                    print("___________________________________________________")
+                    print("     > [-] PREVIOUS\n     > [+] NEXT\n     > [9] BACK\n     > [0] MAIN MENU")
+                    print("___________________________________________________")
+                    selector = input("--> ")
+
+                    if selector == "9":
+                        ovar = None
+                        ooption = None
+                        break
+                    elif selector == "0":
+                        ovar = None
+                        mainoption = True
+                        break
+                    elif selector == "+":
+                        ooption = "7"
+                        break
+                    elif selector == "-":
+                        ooption = "5"
+                        break
+                    else:
+                        os.system("cls")
+                        slow_print("Error: Invalid Input, Please Try Again.")
+                        time.sleep(1)
             elif ooption == "7":
-                pass
+                while True:
+                    os.system("cls")
+                    print("___________________________________________________")
+                    print("|                   ACTIVITY #7:                  |")
+                    print("___________________________________________________")
+
+                    print("___________________________________________________")
+                    print("     > [-] PREVIOUS\n     > [+] NEXT\n     > [9] BACK\n     > [0] MAIN MENU")
+                    print("___________________________________________________")
+                    selector = input("--> ")
+
+                    if selector == "9":
+                        ovar = None
+                        ooption = None
+                        break
+                    elif selector == "0":
+                        ovar = None
+                        mainoption = True
+                        break
+                    elif selector == "+":
+                        ooption = "8"
+                        break
+                    elif selector == "-":
+                        ooption = "6"
+                        break
+                    else:
+                        os.system("cls")
+                        slow_print("Error: Invalid Input, Please Try Again.")
+                        time.sleep(1)
             elif ooption == "8":
-                pass
+                while True:
+                    os.system("cls")
+                    print("___________________________________________________")
+                    print("|                   ACTIVITY #8:                  |")
+                    print("___________________________________________________")
+
+                    print("___________________________________________________")
+                    print("     > [-] PREVIOUS\n     > [+] NEXT\n     > [9] BACK\n     > [0] MAIN MENU")
+                    print("___________________________________________________")
+                    selector = input("--> ")
+
+                    if selector == "9":
+                        ovar = None
+                        ooption = None
+                        break
+                    elif selector == "0":
+                        ovar = None
+                        mainoption = True
+                        break
+                    elif selector == "+":
+                        ooption = "9"
+                        break
+                    elif selector == "-":
+                        ooption = "7"
+                        break
+                    else:
+                        os.system("cls")
+                        slow_print("Error: Invalid Input, Please Try Again.")
+                        time.sleep(1)
             elif ooption == "9":
-                pass
+                    while True:
+                        os.system("cls")
+                        print("___________________________________________________")
+                        print("|                   ACTIVITY #9:                  |")
+                        print("___________________________________________________")
+    
+                        print("___________________________________________________")
+                        print("     > [-] PREVIOUS\n     > [9] BACK\n     > [0] MAIN MENU")
+                        print("___________________________________________________")
+                        selector = input("--> ")
+    
+                        if selector == "9":
+                            ovar = None
+                            ooption = None
+                            break
+                        elif selector == "0":
+                            ovar = None
+                            mainoption = True
+                            break
+                        elif selector == "-":
+                            ooption = "8"
+                            break
+                        else:
+                            os.system("cls")
+                            slow_print("Error: Invalid Input, Please Try Again.")
+                            time.sleep(1)
             elif ooption == "0":
                 break
             elif ooption == "+":
@@ -928,79 +1176,518 @@ while True:
                     if mainoption == True:
                         break
 
-                    os.system("cls")
-                    print("___________________________________________________")
-                    print("|                SELECT AN ACTIVITY:               |")
-                    print("___________________________________________________")
-                    slow_print("     > [1] ACTIVITY 10 \n     > [2] ACTIVITY 11 \n     > [3] ACTIVITY 12 \n     > [4] ACTIVITY 13\n     > [5] ACTIVITY 14\n     > [6] ACTIVITY 15\n     > [7] ACTIVITY 16\n     > [8] ACTIVITY 17\n     > [9] ACTIVITY 18\n     > [-] PREVIOUS\n     > [+] NEXT")
-                    print("___________________________________________________")
-                    slow_print("     > [0] BACK")
-                    print("___________________________________________________")
-                    osoption = input("--> ")
-
+                    osvar = osoption
+                    if osvar is None:
+                        os.system("cls")
+                        print("___________________________________________________")
+                        print("|                SELECT AN ACTIVITY:               |")
+                        print("___________________________________________________")
+                        slow_print("     > [1] ACTIVITY 10 \n     > [2] ACTIVITY 11 \n     > [3] ACTIVITY 12 \n     > [4] ACTIVITY 13\n     > [5] ACTIVITY 14\n     > [6] ACTIVITY 15\n     > [7] ACTIVITY 16\n     > [8] ACTIVITY 17\n     > [9] ACTIVITY 18\n     > [+] NEXT")
+                        print("___________________________________________________")
+                        slow_print("     > [0] BACK")
+                        print("___________________________________________________")
+                        osoption = input("--> ")
+                    
                     if osoption == "1":
-                        pass
-                    elif osoption == "2":
-                        pass
-                    elif osoption == "3":
-                        pass
-                    elif osoption == "4":
-                        pass
-                    elif osoption == "5":
-                        pass
-                    elif osoption == "6":
-                        pass
-                    elif osoption == "7":
-                        pass
-                    elif osoption == "8":
-                        pass
-                    elif osoption == "9":
-                        pass
-                    elif osoption == "0":
-                        mainoption = True
-                        break
-                    elif osoption == "-":
-                        break
-                    elif osoption == "+":
                         while True:
                             os.system("cls")
                             print("___________________________________________________")
-                            print("|                SELECT AN ACTIVITY:               |")
+                            print("|                  ACTIVITY #10:                  |")
                             print("___________________________________________________")
-                            slow_print("     > [1] ACTIVITY 19 \n     > [2] ACTIVITY 20 \n     > [3] ACTIVITY 21 \n     > [4] ACTIVITY 22\n     > [5] ACTIVITY 23\n     > [6] ACTIVITY 24\n     > [7] ACTIVITY 25\n     > [-] PREVIOUS")
+        
                             print("___________________________________________________")
-                            slow_print("     > [0] BACK")
+                            print("     > [+] NEXT\n     > [9] BACK\n     > [0] MAIN MENU")
                             print("___________________________________________________")
-                            otoption = input("--> ")
-                            
-                            if otoption == "1":
-                                pass
-                            elif otoption == "2":
-                                pass
-                            elif otoption == "3":
-                                pass
-                            elif otoption == "4":
-                                pass
-                            elif otoption == "5":
-                                pass
-                            elif otoption == "6":
-                                pass
-                            elif otoption == "7":
-                                pass
-                            elif otoption == "8":
-                                pass
-                            elif otoption == "9":
-                                pass
-                            elif otoption == "0":
+                            selector = input("--> ")
+        
+                            if selector == "9":
+                                osvar = None
+                                osoption = None
+                                break
+                            elif selector == "0":
+                                osvar = None
                                 mainoption = True
                                 break
-                            elif otoption == "-":
+                            elif selector == "+":
+                                osoption = "2"
                                 break
                             else:
                                 os.system("cls")
                                 slow_print("Error: Invalid Input, Please Try Again.")
                                 time.sleep(1)
+                    elif osoption == "2":
+                        while True:
+                            os.system("cls")
+                            print("___________________________________________________")
+                            print("|                  ACTIVITY #11:                  |")
+                            print("___________________________________________________")
+        
+                            print("___________________________________________________")
+                            print("     > [-] PREVIOUS\n     > [+] NEXT\n     > [9] BACK\n     > [0] MAIN MENU")
+                            print("___________________________________________________")
+                            selector = input("--> ")
+        
+                            if selector == "9":
+                                osvar = None
+                                osoption = None
+                                break
+                            elif selector == "0":
+                                osvar = None
+                                mainoption = True
+                                break
+                            elif selector == "+":
+                                osoption = "3"
+                                break
+                            elif selector == "-":
+                                osoption = "1"
+                                break
+                            else:
+                                os.system("cls")
+                                slow_print("Error: Invalid Input, Please Try Again.")
+                                time.sleep(1)
+                    elif osoption == "3":
+                        while True:
+                            os.system("cls")
+                            print("___________________________________________________")
+                            print("|                   ACTIVITY #12:                  |")
+                            print("___________________________________________________")
+        
+                            print("___________________________________________________")
+                            print("     > [-] PREVIOUS\n     > [+] NEXT\n     > [9] BACK\n     > [0] MAIN MENU")
+                            print("___________________________________________________")
+                            selector = input("--> ")
+        
+                            if selector == "9":
+                                osvar = None
+                                osoption = None
+                                break
+                            elif selector == "0":
+                                osvar = None
+                                mainoption = True
+                                break
+                            elif selector == "+":
+                                osoption = "4"
+                                break
+                            elif selector == "-":
+                                osoption = "2"
+                                break
+                            else:
+                                os.system("cls")
+                                slow_print("Error: Invalid Input, Please Try Again.")
+                                time.sleep(1)
+                    elif osoption == "4":
+                        while True:
+                            os.system("cls")
+                            print("___________________________________________________")
+                            print("|                   ACTIVITY #13:                  |")
+                            print("___________________________________________________")
+        
+                            print("___________________________________________________")
+                            print("     > [-] PREVIOUS\n     > [+] NEXT\n     > [9] BACK\n     > [0] MAIN MENU")
+                            print("___________________________________________________")
+                            selector = input("--> ")
+        
+                            if selector == "9":
+                                osvar = None
+                                osoption = None
+                                break
+                            elif selector == "0":
+                                osvar = None
+                                mainoption = True
+                                break
+                            elif selector == "+":
+                                osoption = "5"
+                                break
+                            elif selector == "-":
+                                osoption = "3"
+                                break
+                            else:
+                                os.system("cls")
+                                slow_print("Error: Invalid Input, Please Try Again.")
+                                time.sleep(1)
+                    elif osoption == "5":
+                        while True:
+                            os.system("cls")
+                            print("___________________________________________________")
+                            print("|                  ACTIVITY #14:                  |")
+                            print("___________________________________________________")
+        
+                            print("___________________________________________________")
+                            print("     > [-] PREVIOUS\n     > [+] NEXT\n     > [9] BACK\n     > [0] MAIN MENU")
+                            print("___________________________________________________")
+                            selector = input("--> ")
+        
+                            if selector == "9":
+                                osvar = None
+                                osoption = None
+                                break
+                            elif selector == "0":
+                                osvar = None
+                                mainoption = True
+                                break
+                            elif selector == "+":
+                                osoption = "6"
+                                break
+                            elif selector == "-":
+                                osoption = "4"
+                                break
+                            else:
+                                os.system("cls")
+                                slow_print("Error: Invalid Input, Please Try Again.")
+                                time.sleep(1)
+                    elif osoption == "6":
+                        while True:
+                            os.system("cls")
+                            print("___________________________________________________")
+                            print("|                  ACTIVITY #15:                  |")
+                            print("___________________________________________________")
+        
+                            print("___________________________________________________")
+                            print("     > [-] PREVIOUS\n     > [+] NEXT\n     > [9] BACK\n     > [0] MAIN MENU")
+                            print("___________________________________________________")
+                            selector = input("--> ")
+        
+                            if selector == "9":
+                                osvar = None
+                                osoption = None
+                                break
+                            elif selector == "0":
+                                osvar = None
+                                mainoption = True
+                                break
+                            elif selector == "+":
+                                osoption = "7"
+                                break
+                            elif selector == "-":
+                                osoption = "5"
+                                break
+                            else:
+                                os.system("cls")
+                                slow_print("Error: Invalid Input, Please Try Again.")
+                                time.sleep(1)
+                    elif osoption == "7":
+                        while True:
+                            os.system("cls")
+                            print("___________________________________________________")
+                            print("|                   ACTIVITY #16:                  |")
+                            print("___________________________________________________")
+        
+                            print("___________________________________________________")
+                            print("     > [-] PREVIOUS\n     > [+] NEXT\n     > [9] BACK\n     > [0] MAIN MENU")
+                            print("___________________________________________________")
+                            selector = input("--> ")
+        
+                            if selector == "9":
+                                osvar = None
+                                osoption = None
+                                break
+                            elif selector == "0":
+                                osvar = None
+                                mainoption = True
+                                break
+                            elif selector == "+":
+                                osoption = "8"
+                                break
+                            elif selector == "-":
+                                osoption = "6"
+                                break
+                            else:
+                                os.system("cls")
+                                slow_print("Error: Invalid Input, Please Try Again.")
+                                time.sleep(1)
+                    elif osoption == "8":
+                        while True:
+                            os.system("cls")
+                            print("___________________________________________________")
+                            print("|                  ACTIVITY #17:                  |")
+                            print("___________________________________________________")
+        
+                            print("___________________________________________________")
+                            print("     > [-] PREVIOUS\n     > [+] NEXT\n     > [9] BACK\n     > [0] MAIN MENU")
+                            print("___________________________________________________")
+                            selector = input("--> ")
+        
+                            if selector == "9":
+                                osvar = None
+                                osoption = None
+                                break
+                            elif selector == "0":
+                                osvar = None
+                                mainoption = True
+                                break
+                            elif selector == "+":
+                                osoption = "9"
+                                break
+                            elif selector == "-":
+                                osoption = "7"
+                                break
+                            else:
+                                os.system("cls")
+                                slow_print("Error: Invalid Input, Please Try Again.")
+                                time.sleep(1)
+                    elif osoption == "9":
+                            while True:
+                                os.system("cls")
+                                print("___________________________________________________")
+                                print("|                  ACTIVITY #18:                  |")
+                                print("___________________________________________________")
+            
+                                print("___________________________________________________")
+                                print("     > [-] PREVIOUS\n     > [9] BACK\n     > [0] MAIN MENU")
+                                print("___________________________________________________")
+                                selector = input("--> ")
+            
+                                if selector == "9":
+                                    osvar = None
+                                    osoption = None
+                                    break
+                                elif selector == "0":
+                                    osvar = None
+                                    mainoption = True
+                                    break
+                                elif selector == "-":
+                                    osoption = "8"
+                                    break
+                                else:
+                                    os.system("cls")
+                                    slow_print("Error: Invalid Input, Please Try Again.")
+                                    time.sleep(1)
+                    elif osoption == "0":
+                        mainoption = True
+                        break
+                    elif osoption == "+":
+                        while True:
+                            os.system("cls")
+                            otvar = otoption
+                            if otvar is None:
+                                print("___________________________________________________")
+                                print("|                SELECT AN ACTIVITY:               |")
+                                print("___________________________________________________")
+                                slow_print("     > [1] ACTIVITY 19 \n     > [2] ACTIVITY 20 \n     > [3] ACTIVITY 21 \n     > [4] ACTIVITY 22\n     > [5] ACTIVITY 23\n     > [6] ACTIVITY 24\n     > [7] ACTIVITY 25")
+                                print("___________________________________________________")
+                                slow_print("     > [0] BACK")
+                                print("___________________________________________________")
+                                otoption = input("--> ")
+                            
+                            if otoption == "1":
+                                while True:
+                                    os.system("cls")
+                                    print("___________________________________________________")
+                                    print("|                  ACTIVITY #19:                  |")
+                                    print("___________________________________________________")
+                
+                                    print("___________________________________________________")
+                                    print("     > [+] NEXT\n     > [9] BACK\n     > [0] MAIN MENU")
+                                    print("___________________________________________________")
+                                    selector = input("--> ")
+                
+                                    if selector == "9":
+                                        otvar = None
+                                        otoption = None
+                                        break
+                                    elif selector == "0":
+                                        otvar = None
+                                        mainoption = True
+                                        break
+                                    elif selector == "+":
+                                        otoption = "2"
+                                        break
+                                    else:
+                                        os.system("cls")
+                                        slow_print("Error: Invalid Input, Please Try Again.")
+                                        time.sleep(1)
+                            elif otoption == "2":
+                                while True:
+                                    os.system("cls")
+                                    print("___________________________________________________")
+                                    print("|                  ACTIVITY #20:                  |")
+                                    print("___________________________________________________")
+                
+                                    print("___________________________________________________")
+                                    print("     > [-] PREVIOUS\n     > [+] NEXT\n     > [9] BACK\n     > [0] MAIN MENU")
+                                    print("___________________________________________________")
+                                    selector = input("--> ")
+                
+                                    if selector == "9":
+                                        otvar = None
+                                        otoption = None
+                                        break
+                                    elif selector == "0":
+                                        otvar = None
+                                        mainoption = True
+                                        break
+                                    elif selector == "+":
+                                        otoption = "3"
+                                        break
+                                    elif selector == "-":
+                                        otoption = "1"
+                                        break
+                                    else:
+                                        os.system("cls")
+                                        slow_print("Error: Invalid Input, Please Try Again.")
+                                        time.sleep(1)
+                            elif otoption == "3":
+                                while True:
+                                    os.system("cls")
+                                    print("___________________________________________________")
+                                    print("|                  ACTIVITY #21:                  |")
+                                    print("___________________________________________________")
+                
+                                    print("___________________________________________________")
+                                    print("     > [-] PREVIOUS\n     > [+] NEXT\n     > [9] BACK\n     > [0] MAIN MENU")
+                                    print("___________________________________________________")
+                                    selector = input("--> ")
+                
+                                    if selector == "9":
+                                        otvar = None
+                                        otoption = None
+                                        break
+                                    elif selector == "0":
+                                        otvar = None
+                                        mainoption = True
+                                        break
+                                    elif selector == "+":
+                                        otoption = "4"
+                                        break
+                                    elif selector == "-":
+                                        otoption = "2"
+                                        break
+                                    else:
+                                        os.system("cls")
+                                        slow_print("Error: Invalid Input, Please Try Again.")
+                                        time.sleep(1)
+                            elif otoption == "4":
+                                while True:
+                                    os.system("cls")
+                                    print("___________________________________________________")
+                                    print("|                  ACTIVITY #22:                  |")
+                                    print("___________________________________________________")
+                
+                                    print("___________________________________________________")
+                                    print("     > [-] PREVIOUS\n     > [+] NEXT\n     > [9] BACK\n     > [0] MAIN MENU")
+                                    print("___________________________________________________")
+                                    selector = input("--> ")
+                
+                                    if selector == "9":
+                                        otvar = None
+                                        otoption = None
+                                        break
+                                    elif selector == "0":
+                                        otvar = None
+                                        mainoption = True
+                                        break
+                                    elif selector == "+":
+                                        otoption = "5"
+                                        break
+                                    elif selector == "-":
+                                        otoption = "3"
+                                        break
+                                    else:
+                                        os.system("cls")
+                                        slow_print("Error: Invalid Input, Please Try Again.")
+                                        time.sleep(1)
+                            elif otoption == "5":
+                                while True:
+                                    os.system("cls")
+                                    print("___________________________________________________")
+                                    print("|                  ACTIVITY #23:                  |")
+                                    print("___________________________________________________")
+                
+                                    print("___________________________________________________")
+                                    print("     > [-] PREVIOUS\n     > [+] NEXT\n     > [9] BACK\n     > [0] MAIN MENU")
+                                    print("___________________________________________________")
+                                    selector = input("--> ")
+                
+                                    if selector == "9":
+                                        otvar = None
+                                        otoption = None
+                                        break
+                                    elif selector == "0":
+                                        otvar = None
+                                        mainoption = True
+                                        break
+                                    elif selector == "+":
+                                        otoption = "6"
+                                        break
+                                    elif selector == "-":
+                                        otoption = "4"
+                                        break
+                                    else:
+                                        os.system("cls")
+                                        slow_print("Error: Invalid Input, Please Try Again.")
+                                        time.sleep(1)
+                            elif otoption == "6":
+                                while True:
+                                    os.system("cls")
+                                    print("___________________________________________________")
+                                    print("|                  ACTIVITY #24:                  |")
+                                    print("___________________________________________________")
+                
+                                    print("___________________________________________________")
+                                    print("     > [-] PREVIOUS\n     > [+] NEXT\n     > [9] BACK\n     > [0] MAIN MENU")
+                                    print("___________________________________________________")
+                                    selector = input("--> ")
+                
+                                    if selector == "9":
+                                        otvar = None
+                                        otoption = None
+                                        break
+                                    elif selector == "0":
+                                        otvar = None
+                                        mainoption = True
+                                        break
+                                    elif selector == "+":
+                                        otoption = "7"
+                                        break
+                                    elif selector == "-":
+                                        otoption = "5"
+                                        break
+                                    else:
+                                        os.system("cls")
+                                        slow_print("Error: Invalid Input, Please Try Again.")
+                                        time.sleep(1)
+                            elif otoption == "7":
+                                while True:
+                                    os.system("cls")
+                                    print("___________________________________________________")
+                                    print("|                  ACTIVITY #25:                  |")
+                                    print("___________________________________________________")
+                
+                                    print("___________________________________________________")
+                                    print("     > [-] PREVIOUS\n     > [+] NEXT\n     > [9] BACK\n     > [0] MAIN MENU")
+                                    print("___________________________________________________")
+                                    selector = input("--> ")
+                
+                                    if selector == "9":
+                                        otvar = None
+                                        otoption = None
+                                        break
+                                    elif selector == "0":
+                                        otvar = None
+                                        mainoption = True
+                                        break
+                                    elif selector == "+":
+                                        otoption = "8"
+                                        break
+                                    elif selector == "-":
+                                        otoption = "6"
+                                        break
+                                    else:
+                                        os.system("cls")
+                                        slow_print("Error: Invalid Input, Please Try Again.")
+                                        time.sleep(1)
+                            elif otoption == "0":
+                                mainoption = True
+                                break
+                            else:
+                                otvar = None
+                                otoption = None
+                                os.system("cls")
+                                slow_print("Error: Invalid Input, Please Try Again.")
+                                time.sleep(1)
                     else:
+                        osvar = None
+                        osoption = None
                         os.system("cls")
                         slow_print("Error: Invalid Input, Please Try Again.")
                         time.sleep(1)
