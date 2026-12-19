@@ -1,7 +1,7 @@
-import os, time
+import os, time, inspect
 
 # FUNCTION SLOW PRINT & START-UP
-def slow_print(text, delay=0.05):
+def slow_print(text, delay=0.025):
     for char in text:
         print(char, end="", flush=True)
         time.sleep(delay)
@@ -19,6 +19,9 @@ slow_print("What is your name for formalization?")
 name = input("--> ")
 
 while True:
+    ooption = None
+    toption = None
+    thoption = None
     os.system("cls")
     slow_print(f"Welcome again, {name}! This is the SYSTEM PORTFOLIO made by Deyro.")
     time.sleep(1)
@@ -888,15 +891,17 @@ while True:
             if mainoption == True:
                 break
 
-            os.system("cls")
-            print("___________________________________________________")
-            slow_print("|                SELECT AN ACTIVITY:               |")
-            print("___________________________________________________")
-            slow_print("     > [1] ACTIVITY 1 \n     > [2] ACTIVITY 2 \n     > [3] ACTIVITY 3 \n     > [4] ACTIVITY 4\n     > [5] ACTIVITY 5\n     > [6] ACTIVITY 6\n     > [7] ACTIVITY 7\n     > [8] ACTIVITY 8\n     > [9] ACTIVITY 9\n     > [+] NEXT")
-            print("___________________________________________________")
-            slow_print("     > [0] BACK")
-            print("___________________________________________________")
-            ooption = input("--> ")
+            ovar = ooption
+            if ovar is None:
+                os.system("cls")
+                print("___________________________________________________")
+                print("|                SELECT AN ACTIVITY:               |")
+                print("___________________________________________________")
+                slow_print("     > [1] ACTIVITY 1 \n     > [2] ACTIVITY 2 \n     > [3] ACTIVITY 3 \n     > [4] ACTIVITY 4\n     > [5] ACTIVITY 5\n     > [6] ACTIVITY 6\n     > [7] ACTIVITY 7\n     > [8] ACTIVITY 8\n     > [9] ACTIVITY 9\n     > [+] NEXT")
+                print("___________________________________________________")
+                slow_print("     > [0] BACK")
+                print("___________________________________________________")
+                ooption = input("--> ")
 
             if ooption == "1":
                 pass
@@ -992,11 +997,19 @@ while True:
                             elif otoption == "-":
                                 break
                             else:
-                                pass
+                                os.system("cls")
+                                slow_print("Error: Invalid Input, Please Try Again.")
+                                time.sleep(1)
                     else:
-                        pass
+                        os.system("cls")
+                        slow_print("Error: Invalid Input, Please Try Again.")
+                        time.sleep(1)
             else:
-                pass
+                ovar = None
+                ooption = None
+                os.system("cls")
+                slow_print("Error: Invalid Input, Please Try Again.")
+                time.sleep(1)
 
     elif foption == "2":
         def printz():
@@ -1041,36 +1054,264 @@ while True:
             print("\nExample: \ndef greet(name): \n\tprint(\"Hello, \" + name + \"!\") \n\ngreet(\"John\") \ngreet(\"Maria\")")
             print("\nOutput: \nHello, John! \nHello, Maria!")
 
-        os.system("cls")
-        print("___________________________________________________")
-        slow_print("|                 SELECT A LESSON:                |")
-        print("___________________________________________________")
-        slow_print("     > [1] PRINT \n     > [2] ESCAPE SEQUENCE \n     > [3] OPERATORS \n     > [4] IFs STATEMENT\n     > [5] LOOPS\n     > [6] LISTS\n     > [7] DICTIONARY\n     > [8] FUNCTIONS")
-        print("___________________________________________________")
-        slow_print("     > [0] BACK")
-        print("___________________________________________________")
-        toption = input("--> ")
+        while True:
+            if mainoption == True:
+                break
 
-        if toption == "1":
-            pass
-        elif toption == "2":
-            pass
-        elif toption == "3":
-            pass
-        elif toption == "4":
-            pass
-        elif toption == "5":
-            pass
-        elif toption == "6":
-            pass
-        elif toption == "7":
-            pass
-        elif toption == "8":
-            pass
-        elif toption == "0":
-            continue
-        else:
-            pass
+            tvar = toption
+            if tvar is None:      
+                os.system("cls")
+                print("___________________________________________________")
+                print("|                 SELECT A LESSON:                |")
+                print("___________________________________________________")
+                slow_print("     > [1] PRINT \n     > [2] ESCAPE SEQUENCE \n     > [3] OPERATORS \n     > [4] IFs STATEMENT\n     > [5] LOOPS\n     > [6] LISTS\n     > [7] DICTIONARY\n     > [8] FUNCTIONS")
+                print("___________________________________________________")
+                slow_print("     > [0] BACK")
+                print("___________________________________________________")
+                toption = input("--> ")
+
+            if toption == "1":
+                while True:
+                    os.system("cls")
+                    print("___________________________________________________")
+                    print("|                  PRINT LESSON:                  |")
+                    print("___________________________________________________")
+
+                    print("___________________________________________________")
+                    print("     > [+] NEXT\n     > [9] BACK\n     > [0] MAIN MENU")
+                    print("___________________________________________________")
+                    selector = input("--> ")
+
+                    if selector == "9":
+                        tvar = None
+                        toption = None
+                        break
+                    elif selector == "0":
+                        tvar = None
+                        mainoption = True
+                        break
+                    elif selector == "+":
+                        toption = "2"
+                        break
+                    else:
+                        os.system("cls")
+                        slow_print("Error: Invalid Input, Please Try Again.")
+                        time.sleep(1)
+            elif toption == "2":
+                while True:
+                    os.system("cls")
+                    print("___________________________________________________")
+                    print("|             ESCAPE SEQUENCE LESSON:             |")
+                    print("___________________________________________________")
+
+                    print("___________________________________________________")
+                    print("     > [-] PREVIOUS\n     > [+] NEXT\n     > [9] BACK\n     > [0] MAIN MENU")
+                    print("___________________________________________________")
+                    selector = input("--> ")
+
+                    if selector == "9":
+                        tvar = None
+                        toption = None
+                        break
+                    elif selector == "0":
+                        tvar = None
+                        mainoption = True
+                        break
+                    elif selector == "+":
+                        toption = "3"
+                        break
+                    elif selector == "-":
+                        toption = "1"
+                        break
+                    else:
+                        os.system("cls")
+                        slow_print("Error: Invalid Input, Please Try Again.")
+                        time.sleep(1)
+            elif toption == "3":
+                while True:
+                    os.system("cls")
+                    print("___________________________________________________")
+                    print("|                 OPERATOR LESSON:                |")
+                    print("___________________________________________________")
+
+                    print("___________________________________________________")
+                    print("     > [-] PREVIOUS\n     > [+] NEXT\n     > [9] BACK\n     > [0] MAIN MENU")
+                    print("___________________________________________________")
+                    selector = input("--> ")
+
+                    if selector == "9":
+                        tvar = None
+                        toption = None
+                        break
+                    elif selector == "0":
+                        tvar = None
+                        mainoption = True
+                        break
+                    elif selector == "+":
+                        toption = "4"
+                        break
+                    elif selector == "-":
+                        toption = "2"
+                        break
+                    else:
+                        os.system("cls")
+                        slow_print("Error: Invalid Input, Please Try Again.")
+                        time.sleep(1)
+            elif toption == "4":
+                while True:
+                    os.system("cls")
+                    print("___________________________________________________")
+                    print("|               IF STATEMENT LESSON:              |")
+                    print("___________________________________________________")
+
+                    print("___________________________________________________")
+                    print("     > [-] PREVIOUS\n     > [+] NEXT\n     > [9] BACK\n     > [0] MAIN MENU")
+                    print("___________________________________________________")
+                    selector = input("--> ")
+
+                    if selector == "9":
+                        tvar = None
+                        toption = None
+                        break
+                    elif selector == "0":
+                        tvar = None
+                        mainoption = True
+                        break
+                    elif selector == "+":
+                        toption = "5"
+                        break
+                    elif selector == "-":
+                        toption = "3"
+                        break
+                    else:
+                        os.system("cls")
+                        slow_print("Error: Invalid Input, Please Try Again.")
+                        time.sleep(1)
+            elif toption == "5":
+                while True:
+                    os.system("cls")
+                    print("___________________________________________________")
+                    print("|                  LOOPS LESSON:                  |")
+                    print("___________________________________________________")
+
+                    print("___________________________________________________")
+                    print("     > [-] PREVIOUS\n     > [+] NEXT\n     > [9] BACK\n     > [0] MAIN MENU")
+                    print("___________________________________________________")
+                    selector = input("--> ")
+
+                    if selector == "9":
+                        tvar = None
+                        toption = None
+                        break
+                    elif selector == "0":
+                        tvar = None
+                        mainoption = True
+                        break
+                    elif selector == "+":
+                        toption = "6"
+                        break
+                    elif selector == "-":
+                        toption = "4"
+                        break
+                    else:
+                        os.system("cls")
+                        slow_print("Error: Invalid Input, Please Try Again.")
+                        time.sleep(1)
+            elif toption == "6":
+                while True:
+                    os.system("cls")
+                    print("___________________________________________________")
+                    print("|                  LISTS LESSON:                  |")
+                    print("___________________________________________________")
+
+                    print("___________________________________________________")
+                    print("     > [-] PREVIOUS\n     > [+] NEXT\n     > [9] BACK\n     > [0] MAIN MENU")
+                    print("___________________________________________________")
+                    selector = input("--> ")
+
+                    if selector == "9":
+                        tvar = None
+                        toption = None
+                        break
+                    elif selector == "0":
+                        tvar = None
+                        mainoption = True
+                        break
+                    elif selector == "+":
+                        toption = "7"
+                        break
+                    elif selector == "-":
+                        toption = "5"
+                        break
+                    else:
+                        os.system("cls")
+                        slow_print("Error: Invalid Input, Please Try Again.")
+                        time.sleep(1)
+            elif toption == "7":
+                while True:
+                    os.system("cls")
+                    print("___________________________________________________")
+                    print("|                DICTIONARY LESSON:               |")
+                    print("___________________________________________________")
+
+                    print("___________________________________________________")
+                    print("     > [-] PREVIOUS\n     > [+] NEXT\n     > [9] BACK\n     > [0] MAIN MENU")
+                    print("___________________________________________________")
+                    selector = input("--> ")
+
+                    if selector == "9":
+                        tvar = None
+                        toption = None
+                        break
+                    elif selector == "0":
+                        tvar = None
+                        mainoption = True
+                        break
+                    elif selector == "+":
+                        toption = "8"
+                        break
+                    elif selector == "-":
+                        toption = "6"
+                        break
+                    else:
+                        os.system("cls")
+                        slow_print("Error: Invalid Input, Please Try Again.")
+                        time.sleep(1)
+            elif toption == "8":
+                while True:
+                    os.system("cls")
+                    print("___________________________________________________")
+                    print("|                 FUNCTION LESSON:                |")
+                    print("___________________________________________________")
+
+                    print("___________________________________________________")
+                    print("     > [-] PREVIOUS\n     > [9] BACK\n     > [0] MAIN MENU")
+                    print("___________________________________________________")
+                    selector = input("--> ")
+
+                    if selector == "9":
+                        tvar = None
+                        toption = None
+                        break
+                    elif selector == "0":
+                        tvar = None
+                        mainoption = True
+                        break
+                    elif selector == "-":
+                        toption = "7"
+                        break
+                    else:
+                        os.system("cls")
+                        slow_print("Error: Invalid Input, Please Try Again.")
+                        time.sleep(1)
+            elif toption == "0":
+                break
+            else:
+                tvar = None
+                toption = None
+                os.system("cls")
+                slow_print("Error: Invalid Input, Please Try Again.")
+                time.sleep(1)
 
     elif foption == "3":
         def cc1():
@@ -1374,36 +1615,294 @@ while True:
                         print(" ", end="")
                 print()
 
-        os.system("cls")
-        print("___________________________________________________")
-        slow_print("|            SELECT A CODE CHALLENGE:             |")
-        print("___________________________________________________")
-        slow_print("     > [1] CODE CHALLENGE #1 \n     > [2] CODE CHALLENGE #2 \n     > [3] CODE CHALLENGE #3 \n     > [4] CODE CHALLENGE #4\n     > [5] CODE CHALLENGE #5\n     > [6] CODE CHALLENGE #6\n     > [7] CODE CHALLENGE #7\n     > [8] CODE CHALLENGE #8\n     > [9] CODE CHALLENGE #9")
-        print("___________________________________________________")
-        slow_print("     > [0] BACK")
-        print("___________________________________________________")
-        thoption = input("--> ")
+        while True:
+            if mainoption == True:
+                break
+            
+            thvar = thoption
+            if thvar is None:
+                os.system("cls")
+                print("___________________________________________________")
+                print("|            SELECT A CODE CHALLENGE:             |")
+                print("___________________________________________________")
+                slow_print("     > [1] CODE CHALLENGE #1 \n     > [2] CODE CHALLENGE #2 \n     > [3] CODE CHALLENGE #3 \n     > [4] CODE CHALLENGE #4\n     > [5] CODE CHALLENGE #5\n     > [6] CODE CHALLENGE #6\n     > [7] CODE CHALLENGE #7\n     > [8] CODE CHALLENGE #8\n     > [9] CODE CHALLENGE #9")
+                print("___________________________________________________")
+                slow_print("     > [0] BACK")
+                print("___________________________________________________")
+                thoption = input("--> ")
 
-        if thoption == "1":
-            pass
-        elif thoption == "2":
-            pass
-        elif thoption == "3":
-            pass
-        elif thoption == "4":
-            pass
-        elif thoption == "5":
-            pass
-        elif thoption == "6":
-            pass
-        elif thoption == "7":
-            pass
-        elif thoption == "8":
-            pass
-        elif thoption == "0":
-            continue
-        else:
-            pass
+            if thoption == "1":
+                while True:
+                    os.system("cls")
+                    print("___________________________________________________")
+                    print("|                CODE CHALLENGE #1:               |")
+                    print("___________________________________________________")
+
+                    print("___________________________________________________")
+                    print("     > [+] NEXT\n     > [9] BACK\n     > [0] MAIN MENU")
+                    print("___________________________________________________")
+                    selector = input("--> ")
+
+                    if selector == "9":
+                        thvar = None
+                        thoption = None
+                        break
+                    elif selector == "0":
+                        thvar = None
+                        mainoption = True
+                        break
+                    elif selector == "+":
+                        thoption = "2"
+                        break
+                    else:
+                        os.system("cls")
+                        slow_print("Error: Invalid Input, Please Try Again.")
+                        time.sleep(1)
+            elif thoption == "2":
+                while True:
+                    os.system("cls")
+                    print("___________________________________________________")
+                    print("|                CODE CHALLENGE #2:               |")
+                    print("___________________________________________________")
+
+                    print("___________________________________________________")
+                    print("     > [-] PREVIOUS\n     > [+] NEXT\n     > [9] BACK\n     > [0] MAIN MENU")
+                    print("___________________________________________________")
+                    selector = input("--> ")
+
+                    if selector == "9":
+                        thvar = None
+                        thoption = None
+                        break
+                    elif selector == "0":
+                        thvar = None
+                        mainoption = True
+                        break
+                    elif selector == "+":
+                        thoption = "3"
+                        break
+                    elif selector == "-":
+                        thoption = "1"
+                        break
+                    else:
+                        os.system("cls")
+                        slow_print("Error: Invalid Input, Please Try Again.")
+                        time.sleep(1)
+            elif thoption == "3":
+                while True:
+                    os.system("cls")
+                    print("___________________________________________________")
+                    print("|                CODE CHALLENGE #3:               |")
+                    print("___________________________________________________")
+
+                    print("___________________________________________________")
+                    print("     > [-] PREVIOUS\n     > [+] NEXT\n     > [9] BACK\n     > [0] MAIN MENU")
+                    print("___________________________________________________")
+                    selector = input("--> ")
+
+                    if selector == "9":
+                        thvar = None
+                        thoption = None
+                        break
+                    elif selector == "0":
+                        thvar = None
+                        mainoption = True
+                        break
+                    elif selector == "+":
+                        thoption = "4"
+                        break
+                    elif selector == "-":
+                        thoption = "2"
+                        break
+                    else:
+                        os.system("cls")
+                        slow_print("Error: Invalid Input, Please Try Again.")
+                        time.sleep(1)
+            elif thoption == "4":
+                while True:
+                    os.system("cls")
+                    print("___________________________________________________")
+                    print("|                CODE CHALLENGE #4:               |")
+                    print("___________________________________________________")
+
+                    print("___________________________________________________")
+                    print("     > [-] PREVIOUS\n     > [+] NEXT\n     > [9] BACK\n     > [0] MAIN MENU")
+                    print("___________________________________________________")
+                    selector = input("--> ")
+
+                    if selector == "9":
+                        thvar = None
+                        thoption = None
+                        break
+                    elif selector == "0":
+                        thvar = None
+                        mainoption = True
+                        break
+                    elif selector == "+":
+                        thoption = "5"
+                        break
+                    elif selector == "-":
+                        thoption = "3"
+                        break
+                    else:
+                        os.system("cls")
+                        slow_print("Error: Invalid Input, Please Try Again.")
+                        time.sleep(1)
+            elif thoption == "5":
+                while True:
+                    os.system("cls")
+                    print("___________________________________________________")
+                    print("|                CODE CHALLENGE #5:               |")
+                    print("___________________________________________________")
+
+                    print("___________________________________________________")
+                    print("     > [-] PREVIOUS\n     > [+] NEXT\n     > [9] BACK\n     > [0] MAIN MENU")
+                    print("___________________________________________________")
+                    selector = input("--> ")
+
+                    if selector == "9":
+                        thvar = None
+                        thoption = None
+                        break
+                    elif selector == "0":
+                        thvar = None
+                        mainoption = True
+                        break
+                    elif selector == "+":
+                        thoption = "6"
+                        break
+                    elif selector == "-":
+                        thoption = "4"
+                        break
+                    else:
+                        os.system("cls")
+                        slow_print("Error: Invalid Input, Please Try Again.")
+                        time.sleep(1)
+            elif thoption == "6":
+                while True:
+                    os.system("cls")
+                    print("___________________________________________________")
+                    print("|                CODE CHALLENGE #6:               |")
+                    print("___________________________________________________")
+
+                    print("___________________________________________________")
+                    print("     > [-] PREVIOUS\n     > [+] NEXT\n     > [9] BACK\n     > [0] MAIN MENU")
+                    print("___________________________________________________")
+                    selector = input("--> ")
+
+                    if selector == "9":
+                        thvar = None
+                        thoption = None
+                        break
+                    elif selector == "0":
+                        thvar = None
+                        mainoption = True
+                        break
+                    elif selector == "+":
+                        thoption = "7"
+                        break
+                    elif selector == "-":
+                        thoption = "5"
+                        break
+                    else:
+                        os.system("cls")
+                        slow_print("Error: Invalid Input, Please Try Again.")
+                        time.sleep(1)
+            elif thoption == "7":
+                while True:
+                    os.system("cls")
+                    print("___________________________________________________")
+                    print("|                CODE CHALLENGE #7:               |")
+                    print("___________________________________________________")
+
+                    print("___________________________________________________")
+                    print("     > [-] PREVIOUS\n     > [+] NEXT\n     > [9] BACK\n     > [0] MAIN MENU")
+                    print("___________________________________________________")
+                    selector = input("--> ")
+
+                    if selector == "9":
+                        thvar = None
+                        thoption = None
+                        break
+                    elif selector == "0":
+                        thvar = None
+                        mainoption = True
+                        break
+                    elif selector == "+":
+                        thoption = "8"
+                        break
+                    elif selector == "-":
+                        thoption = "6"
+                        break
+                    else:
+                        os.system("cls")
+                        slow_print("Error: Invalid Input, Please Try Again.")
+                        time.sleep(1)
+            elif thoption == "8":
+                while True:
+                    os.system("cls")
+                    print("___________________________________________________")
+                    print("|                CODE CHALLENGE #8:               |")
+                    print("___________________________________________________")
+
+                    print("___________________________________________________")
+                    print("     > [-] PREVIOUS\n     > [+] NEXT\n     > [9] BACK\n     > [0] MAIN MENU")
+                    print("___________________________________________________")
+                    selector = input("--> ")
+
+                    if selector == "9":
+                        thvar = None
+                        thoption = None
+                        break
+                    elif selector == "0":
+                        thvar = None
+                        mainoption = True
+                        break
+                    elif selector == "+":
+                        thoption = "9"
+                        break
+                    elif selector == "-":
+                        thoption = "7"
+                        break
+                    else:
+                        os.system("cls")
+                        slow_print("Error: Invalid Input, Please Try Again.")
+                        time.sleep(1)
+            elif thoption == "9":
+                    while True:
+                        os.system("cls")
+                        print("___________________________________________________")
+                        print("|                CODE CHALLENGE #9:               |")
+                        print("___________________________________________________")
+    
+                        print("___________________________________________________")
+                        print("     > [-] PREVIOUS\n     > [9] BACK\n     > [0] MAIN MENU")
+                        print("___________________________________________________")
+                        selector = input("--> ")
+    
+                        if selector == "9":
+                            thvar = None
+                            thoption = None
+                            break
+                        elif selector == "0":
+                            thvar = None
+                            mainoption = True
+                            break
+                        elif selector == "-":
+                            thoption = "8"
+                            break
+                        else:
+                            os.system("cls")
+                            slow_print("Error: Invalid Input, Please Try Again.")
+                            time.sleep(1)
+            elif thoption == "0":
+                break
+            else:
+                thvar = None
+                thoption = None
+                os.system("cls")
+                slow_print("Error: Invalid Input, Please Try Again.")
+                time.sleep(1)
             
     elif foption == "0":
         break
